@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Library</title>
+    <link rel="stylesheet" href="project.css">
+    <link rel="stylesheet" href="addBooks.css">
+    
+</head>
+<body>
+    <div class="header">
+        <img src="pictures/R.png" id="bat" onclick="goToBook();">
+        <ul>
+            <li class="green cursor">Books</li>
+            <li class="blur notSelected cursor" onclick="goToAuthor();">Authors</li>
+        </ul>
+        <img src="/pictures/user-circle.png" alt="">
+    </div>
+    
+    <div class="second">
+        <div class="search">
+            <img src="pictures/search.png" alt="">
+            <input type="text" name="search" placeholder="search" class="blur" id="hello">
+            <img src="pictures/adjustments.png" alt="" onclick="filter();" class="cursor">
+        </div>
+
+        <div class="btn green cursor" id="addWin" onclick="showAddW();">
+            <img src="pictures/plus.png" alt="" class="icon">
+            <p>Add a Book</p>
+        </div>
+    </div>
+    <div class="third">
+        <span class="filter blur" style="display: none;">
+            <div class="searchF">
+                <img src="pictures/search.png" alt="">
+                <input type="text" placeholder="search" class="inputF">
+            </div>
+            <div class="author">
+                <img src="pictures/user.png" alt="">
+                <h3>NO AUTHOR</h3>
+                <p>0</p>
+            </div>
+        </span>
+        
+
+        <span class="productS" id="productS"> </span>
+        
+    </div>
+
+    <div class="btn del cursor" onclick="showDltW();" id="dele">
+        <img src="pictures/trash.png" alt=" " class="icon" >
+        <p>Delete Books</p>
+    </div>
+
+    <div class="window addWindow" >
+        <div class="addW">
+            <h1>ADD A BOOK</h1>
+            <img src="pictures/x.png" alt="" onclick="hideAddW();" class="cursor">
+            <form id="addForm">
+                <label for="bookN">Book Name</label>
+                <label for="bookY">Year edition</label>
+                <input type="text" id="bookN">
+                <input type="number" id="bookY">
+                <label>Book Id</label>
+                <label for="bookA">Author</label>
+                <input type="number" name="" id="bookId">
+                <input type="text" id="bookA">
+                <input type="submit" value="submit">
+                <input type="reset" value="reset">
+            </form>
+            <div class="authorsA">
+                <button class="btn" id="addAuthor">add the author</button>
+            </div>
+        </div>
+    </div>
+    <div class="window addWindow" >
+        <div class="addW">
+            <h1>EDIT A BOOK</h1>
+            <img src="pictures/x.png" alt="" onclick="hideEditW();" class="cursor">
+            <form id="editForm">
+                <label for="bookNE">Book Name</label>
+                <label for="bookYE">Year edition</label>
+                <input type="text" id="bookNE">
+                <input type="number" id="bookYE">
+                <label>Book Id</label>
+                <label for="bookAE">Author</label>
+                <input type="number" name="" id="bookIdE">
+                <input type="text" id="bookAE">
+                <input type="submit" value="submit">
+                <input type="reset" value="reset">
+            </form>
+            <div class="authorsAE">
+                <button class="btn" id="addAuthorE">add the author</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="window deleteW" >
+        <div class="addW dltW">
+            <h1>ARE YOU SURE YOU WANT TO DELETE?</h1>
+            <img src="pictures/x.png" alt="" onclick="hideDltW();" class="cursor">
+            <input type="button" value="YES" >
+            <input type="button" value="NO" onclick="hideDltW();">
+        </div>
+    </div>
+        
+    
+
+    
+
+    <script src="project.js"></script>
+
+</body>
+</html>
+
+

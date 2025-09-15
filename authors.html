@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authors</title>
+    <link rel="stylesheet" href="project.css">
+    <link rel="stylesheet" href="addBooks.css">
+</head>
+<body>
+    <div class="header">
+        <img src="pictures/R.png" id="bat" onclick="goToBook();" >
+        <ul>
+            <li class="blur notSelected cursor" onclick="goToBook();">Books</li>
+            <li class="green cursor">Authors</li>
+        </ul>
+        <img src="/pictures/user-circle.png" alt="">
+    </div>
+    
+    <div class="second">
+        <div class="search">
+            <img src="pictures/search.png" alt="">
+            <input type="text" name="search" placeholder="search" class="blur">
+        </div>
+
+        <div class="btn green cursor" onclick="showAddW();">
+            <img src="pictures/plus.png" alt="" class="icon">
+            <p>add an Author</p>
+        </div>
+    </div>
+    <div class="third">
+        
+        <span class="productS"></span>
+    </div>
+
+    <div class="btn del cursor" id="dele">
+        <img src="pictures/trash.png" alt="" class="icon" >
+        <p>Delete Authors</p>
+    </div>
+
+    <div class="window addWindowA" >
+        <div class="addW">
+            <h1>ADD AN AUTHOR</h1>
+            <img src="pictures/x.png" alt="" onclick="hideAddW();" class="cursor">
+            <form method="post" id="addA">
+                <label for="authorFn">First Name</label>
+                <label for="authorLn">Last Name</label>
+                <input type="text" id="authorFn" name="nom">
+                <input type="text" id="authorLn" name="prenom">
+                <label for="authorId">Id</label>
+                <div></div>
+                <input type="number" name="id_author" id="authorId">
+                <div></div>
+                <input type="submit" value="submit">
+                <input type="reset" value="reset">
+            </form>
+        </div>
+    </div>
+
+    <div class="window addWindowA" >
+        <div class="addW">
+            <h1>EDIT THE INFO OF AN AUTHOR</h1>
+            <img src="pictures/x.png" alt="" onclick="hideAddW();" class="cursor">
+            <form method="post" action="">
+                <label for="authorFnE">First Name</label>
+                <label for="authorLnE">Last Name</label>
+                <input type="text" id="authorFnE">
+                <input type="text" id="authorLnE">
+                <label for="authorIdE">Id</label>
+                <div></div>
+                <input type="number" id="authorIdE">
+                <div></div>
+                <input type="submit" value="submit">
+                <input type="reset" value="reset">
+            </form>
+            
+        </div>
+    </div>
+    
+
+    <div class="window deleteW" >
+        <div class="addW dltW">
+            <h1>ARE YOU SURE YOU WANT TO DELETE?</h1>
+            <img src="pictures/x.png" alt="" onclick="hideDltW();" class="cursor">
+            <input type="button" value="YES" >
+            <input type="button" value="NO" onclick="hideDltW();">
+        </div>
+    </div>
+        
+    
+
+    <!-- <script src="showA.js"></script> -->
+    <script src="project.js"></script>
+</body>
+</html>

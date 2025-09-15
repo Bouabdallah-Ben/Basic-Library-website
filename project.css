@@ -1,0 +1,189 @@
+body{
+    background-image: url("pictures/janko-ferlic-sfL_QOnmy00-unsplash.jpg");
+    background-position: contain;
+    background-size: cover;
+    
+}
+*{
+    color: white;
+}
+
+#bat{
+    width: 5%;
+    
+}
+.search{
+    position: relative;
+    width: 25%;
+    margin-right: 27%;
+}
+.btn{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 30px;
+    padding: 7px 10px;
+} 
+
+.blur{
+    background-color: rgba(15, 23, 26, 0.35);
+    backdrop-filter: blur(6px);
+}
+.bold{
+    font-weight: bold;
+    margin-right: 20%;
+}
+div[class="search"] input,.inputF{
+    width: 100%;
+    height: 20px;
+    border-radius: 20px;
+    border: 2px solid #545F71;
+    outline: 0px;
+    padding-left: 30px;
+}
+ul{
+    margin: 0px;
+}
+ul li{
+    display: inline-block;
+    margin: 0px 10px;
+    padding: 7px 15px;
+    border-radius: 30px;
+}
+
+.notSelected{
+    border: 2px solid #39DB7D;
+    color:#39DB7D;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+}
+p{
+    display: inline-block;
+    margin: 0;
+}
+span p{
+    color: rgb(185, 185, 185);
+}
+img[src="pictures/plus.png"],img[src="pictures/trash.png"]{
+    width: 20%;
+}
+.green{
+    background-color: #39DB7D;
+}
+.cursor:hover{
+    cursor: pointer;
+}
+.second{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin: 25px 0px;
+}
+img[src="pictures/adjustments.png"]{
+    width: 20px;
+    position: absolute;
+    right: -20px;
+    top: 15%;
+}
+img[src="pictures/search.png"]{
+    width: 15px;
+    position: absolute;
+    left: 10px;
+    top: 18%;
+    z-index: 3;
+}
+.third{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 700px;
+    column-gap: 10px;
+}
+.productS{
+    overflow-y: scroll;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 80px 80px 80px 80px 80px 80px 80px;
+    row-gap: 22px;
+}
+
+.mainP{
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 1fr 15fr 1fr 1fr;
+    column-gap: 15px;
+}
+div[class~="mainP"] img:nth-child(2){
+    width: 60px;
+}
+.check{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    
+}
+h3{
+    margin: 10px 0px 10px;
+}
+
+
+img[src="pictures/pencil.png"],img[src="pictures/trash.png"]:last-child{
+    width: 30px;
+}
+span input{
+    width: 80%;
+}
+div[class="author"] img{
+    width: 45px;
+    grid-row: 1/3
+}
+
+.searchF{
+    position: relative;
+    width: 80%;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.inputF{
+    background-color: transparent;
+    border-radius: 0px;
+    border-width: 0px 0px 2px 0px;
+}
+
+.author{
+    margin: auto;
+    margin-bottom:5px;
+    width: 80%;
+    height: 40px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid rgb(37 37 37 );
+    display: grid;
+    grid-template-columns: 1fr 6fr;
+    grid-template-rows: 1fr;
+}
+img[src="pictures/user.png"] + h3{
+    margin: 0px;
+}
+.filter{
+    border-radius: 30px;
+    padding: 7px 10px
+}
+.del{
+    visibility: hidden;
+    position: absolute;
+    background-color: red;
+    right: 8px;
+    margin-top: 10px;
+}
+input[type="checkbox"]{
+    height: 20px;
+}
+span[class="productS"] span{
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 10px;
+}
